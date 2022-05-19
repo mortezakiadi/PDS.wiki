@@ -16,7 +16,6 @@ Welcome to the PDS wiki!
 <img width="1343" alt="image" src="https://user-images.githubusercontent.com/78783675/169348029-2f4de5f8-77cc-4e56-849a-0e8be1ecb4a2.png">
 
 
-![image](https://user-images.githubusercontent.com/78783675/169349560-e9ca7bfb-f69f-4df5-91fe-c9089b0ade69.png)
 
 
 ## Endpoints (Single and Multi Models)
