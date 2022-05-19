@@ -1,5 +1,12 @@
 Welcome to the PDS wiki!
 
+
+![image](https://user-images.githubusercontent.com/78783675/169348405-889dbf24-a82c-468b-a483-dbd508652c67.png)
+
+
+![image](https://user-images.githubusercontent.com/78783675/169348558-1097c05f-7120-4322-aade-74e7770c274c.png)
+
+
 ## Jupyter Instance on SageMaker:
 
 <img width="1031" alt="image" src="https://user-images.githubusercontent.com/78783675/169347599-1ca311d8-ccee-4e59-8561-725c4788a438.png">
