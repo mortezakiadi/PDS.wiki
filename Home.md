@@ -14,3 +14,8 @@ Welcome to the PDS wiki!
 ## Training Instances on SageMaker:
 
 <img width="1343" alt="image" src="https://user-images.githubusercontent.com/78783675/169348029-2f4de5f8-77cc-4e56-849a-0e8be1ecb4a2.png">
+
+
+## Endpoints (Single and Multi Models)
+
+![image](https://user-images.githubusercontent.com/78783675/169349441-7edeaab2-ea40-422c-a66f-cefd982ef1fb.png)
